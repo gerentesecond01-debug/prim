@@ -119,6 +119,11 @@
       "id": "26",
       "url": "https://agente-moderno-e0np.onrender.com",
       "enabled": true
+    },
+    {
+      "id": "27",
+      "url": "https://agente-moderno-dh9d.onrender.com",
+      "enabled": true
     }
   ]
 }
